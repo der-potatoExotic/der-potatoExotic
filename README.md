@@ -7,11 +7,11 @@ Some basic things:
 - Questionable relation with Python
 - Hates fancy and complicated C++ features (What even is SFINAE anyway?)
 - iets maken op een prive repo ('t is niet klein noch makkelÿk/makkelijk hehe)
-- Shytpost stuff (Foomba, AKA Femme Soule Roomba)
+- Shytpost stuff (Foomba, AKA Femme Soule Roomba, delirium is somehow my default song to put on loop too)
 
   
 Languages that I have (painfully and (MAYBE) regretfully) experienced/used/looked:
-- C# (Root)
+- C# (Root, I still understand it even if I rarelt use it)
 - C/C++ (Main thing)
 - Python (WHY)
 - HTML
@@ -20,7 +20,7 @@ Languages that I have (painfully and (MAYBE) regretfully) experienced/used/looke
 - PHP
 - Java
 - Assembly (God no.)
-- Any shading language (GLSL, HLSL. Which I don't like.)
+- Any shading language (GLSL, HLSL. Which I don't like. Slang is cool though)
 - Lua
 
 Frameworks/Libraries/SDK/Game engine that I have also (painfully and (MAYBE) regretfully) experienced/used/looked:
@@ -38,4 +38,4 @@ Frameworks/Libraries/SDK/Game engine that I have also (painfully and (MAYBE) reg
 - Flax Engine
 - A lot more. (Like ImGui, GLEW, FMOD, Etc.)
 
-Please do not talk about my relation with Unity Technologies. [September 2023](https://en.wikipedia.org/wiki/Unity_(game_engine)#Runtime_fee_controversy) does not forget their actions. ;)
+Please do not talk about my relation with Unity Technologies. [September 2023](https://en.wikipedia.org/wiki/Unity_(game_engine)#Runtime_fee_controversy) does not forget their actions but atleast they're trying to fix themselves. ;)
