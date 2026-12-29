@@ -1,19 +1,4 @@
-## Welkom bij mijn profiel!
-
-<!--
-**der-potatoExotic/der-potatoExotic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Welkom!
 
 Some basic things:
 - Over 2 years of C/C++ experience
@@ -22,6 +7,7 @@ Some basic things:
 - Questionable relation with Python
 - Hates fancy and complicated C++ features (What even is SFINAE anyway?)
 - iets maken op een prive repo ('t is niet klein noch makkelÿk/makkelijk hehe)
+- Shytpost stuff (Foomba, AKA Femme Soule Roomba)
 
   
 Languages that I have (painfully and (MAYBE) regretfully) experienced/used/looked:
